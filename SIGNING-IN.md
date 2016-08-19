@@ -8,6 +8,8 @@
 
 * Click on this to access the admin menu and start making changes to the site.
 
+![](https://drive.google.com/open?id=0B4uQUjKPqBsuLUF0Tk1wdUEwaEE)
+
 
 
 

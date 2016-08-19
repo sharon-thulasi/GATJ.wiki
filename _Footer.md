@@ -1,4 +1,4 @@
 # EDITOR'S MANUAL BY 
 
-![](https://pbs.twimg.com/profile_images/752436304399523840/YZ7bxw-v.jpg)
+![](https://files.slack.com/files-pri/T02CP76KA-F22STAXBM/thesmallaxe_logo_black.png)
 

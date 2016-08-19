@@ -8,7 +8,6 @@
 
 * Click on this to access the admin menu and start making changes to the site.
 
-![](file:///C:/Users/Sharon/Downloads/Gatj.png)
 
 
 
